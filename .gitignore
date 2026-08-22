@@ -1,0 +1,15 @@
+
+# Added by fleet audit 2026-08-22
+__pycache__/
+*.pyc
+.egg-info/
+.wrangler/
+tmp/
+.session/
+.capability/
+_internal/
+node_modules/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+runs/
