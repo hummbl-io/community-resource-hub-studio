@@ -1,0 +1,33 @@
+{
+  "name": "@hummbl/integrations",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./types": "./src/types.ts",
+    "./registry": "./src/registry.ts",
+    "./stubs": "./src/stubs.ts",
+    "./census-acs": "./src/census-acs.ts",
+    "./cdc-places": "./src/cdc-places.ts",
+    "./census-tiger": "./src/census-tiger.ts",
+    "./county-health-rankings": "./src/county-health-rankings.ts",
+    "./ga-dph-oasis": "./src/ga-dph-oasis.ts",
+    "./bls-employment": "./src/bls-employment.ts",
+    "./crossref": "./src/crossref.ts",
+    "./epa-airnow": "./src/epa-airnow.ts",
+    "./federal-register": "./src/federal-register.ts",
+    "./grants-gov": "./src/grants-gov.ts",
+    "./nih-reporter": "./src/nih-reporter.ts",
+    "./noaa-climate": "./src/noaa-climate.ts",
+    "./npi-registry": "./src/npi-registry.ts",
+    "./open-alex": "./src/open-alex.ts",
+    "./propublica-990": "./src/propublica-990.ts",
+    "./pubmed": "./src/pubmed.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "hummbl-archi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "HUMMBL field-report toolkit for the Atlanta Regional Collaborative for Health Improvement — diagnostic and coordination instruments for the SDOH referral network fragmentation wicked problem.",
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "preview": "turbo preview",
+    "deploy": "pnpm --filter studio deploy",
+    "typecheck": "turbo typecheck",
+    "clean": "turbo clean && rimraf node_modules"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.5.4"
+  },
+  "packageManager": "pnpm@11.7.0",
+  "engines": { "node": ">=20", "pnpm": ">=10" }
+}

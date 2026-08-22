@@ -1,0 +1,18 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@hummbl/design-system": ["../../packages/design-system/src/index.ts"],
+      "@hummbl/design-system/*": ["../../packages/design-system/src/*"],
+      "@hummbl/integrations": ["../../packages/integrations/src/index.ts"],
+      "@hummbl/integrations/*": ["../../packages/integrations/src/*"],
+      "@hummbl/data": ["../../packages/data/src/index.ts"],
+      "@hummbl/data/*": ["../../packages/data/src/*"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["src/find/self-check.ts"],
+  "references": [{ "path": "./tsconfig.node.json" }]
+}
